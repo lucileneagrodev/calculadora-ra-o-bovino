@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ração - Bovino Leite</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/reset.css"/>
+    <link rel="stylesheet" href="./css/responsividade.css"/>
+</head>
+
+<body>
+    <div class="bloco-direito">
+        <div class="cabecalho">
+            <h1>Calculadora de Ração - 18% PB</h1>
+            <p>Para vaca em lactação - Milho + Farelo de Soja</p>
+        </div>
+        <div class="quadro">
+            <div class="container">
+                <label>Peso da mistura que quer fazer (kg)</label>
+                <input type="number" id="peso" value="100">
+
+                <label>Proteína desejada na ração (%)</label>
+                <input type="number" id="pbDesejada" value="20">
+
+                <label>Proteína do Milho (%) - padrão 9</label>
+                <input type="number" id="pbMilho" value="9">
+
+                <label>Proteína do Farelo de Soja (%) - padrão 45</label>
+                <input type="number" id="pbSoja" value="45">
+
+                <label>Preço do Milho R$/Kg</label>
+                <input type="number" id="precoMilho" placeholder="Preço do Milho R$/Kg" step="0.01">
+
+                <label>Preço do Farelo R$/Kg</label>
+                <input type="number" id="precoSoja" placeholder="Preço do Farelo R$/Kg" step="0.01">
+
+                <button onclick="calcular()">Calcular Balanceamento</button>
+                <button id="btn-limpar" onclick="limpar()">Limpar</button>
+
+                <div id="resultado"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="rodape">© 2026 Lucilene Machado de Araújo, feito com <span class="coracao">♥</span></footer>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
